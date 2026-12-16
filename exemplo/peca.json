@@ -1,0 +1,10 @@
+{
+  "tipo": "colar",
+  "comprimento_cm": 45,
+  "largura_mm": 5.0,
+  "espessura_mm": 1.2,
+  "metal": "prata925",
+  "pedra": "esmeralda",
+  "corte": "gota",
+  "pedra_mm": 6.0
+}
